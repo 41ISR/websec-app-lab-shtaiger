@@ -98,4 +98,4 @@ cd /srv/web && docker compose up -d
 
 ## Сдача
 
-Ветка `wip` запушена, пул-реквест создан.
+Ветка `wip` запушена, пул-реквест №1 создан: https://github.com/41ISR/websec-app-lab-shtaiger/pull/1
